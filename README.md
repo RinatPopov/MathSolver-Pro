@@ -86,4 +86,4 @@ pyinstaller --noconfirm --onefile --windowed --icon="490.ico" --add-data "490.ic
 ## 📬 Контакты и обратная связь
 
 * **YouTube:** [Rinat Popov — IT & Автоматизация](https://www.youtube.com/@rinatpopov730)
-* Нашли ошибку или хотите предложить новую функцию? Создайте [Issue](../../issues) в этом репозитории!
+* Нашли ошибку или хотите предложить новую функцию? Создайте [Issue](https://github.com/RinatPopov/MathSolver-Pro/issues) в этом репозитории!
